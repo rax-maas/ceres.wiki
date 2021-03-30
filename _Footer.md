@@ -10,7 +10,7 @@ The main objective of this page is to onboard new devs onto the Ceres project. T
 3. [Setup Your Dev Environment](https://github.com/racker/ceres/wiki/_Footer/_edit#setup-your-dev-environment)
 4. [The Future](https://github.com/racker/ceres/wiki/_Footer/_edit#the-future)
 5. [References Links](https://github.com/racker/ceres/wiki/_Footer/_edit#references-links)
-6. [Useful Resources](https://github.com/racker/ceres/wiki/_Footer/_edit#references-links)
+6. [Useful Resources](https://github.com/racker/ceres/wiki/_Footer/_edit#useful-resources)
 
 
 ## Request Access To Development Resources
@@ -104,6 +104,13 @@ For more detailed insights of the ceres application please refer to below links
 1. [Ceres Design document](https://github.com/racker/ceres/blob/master/DESIGN.md)
 1. [Ceres Docs Repo](https://github.com/Rackspace-Segment-Support/ceres-docs-internal) 
 1. [UMB Ceres Ingester Repo](https://github.com/Rackspace-Segment-Support/umb-ceres-ingestor)
+
+## Useful Resources
+
+1. [Spring Boot Webflux](https://docs.spring.io/spring-framework/docs/current/reference/html/web-reactive.html) 
+1. [Spring Reactive + Cassandra](https://docs.spring.io/spring-data/cassandra/docs/current/reference/html/#reference)
+1. [Spring Data Redis](https://docs.spring.io/spring-data/data-redis/docs/current/reference/html/#reference) 
+
 
 
 
