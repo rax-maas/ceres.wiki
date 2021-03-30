@@ -5,7 +5,7 @@
 The main objective of this page is to onboard new devs onto the Ceres project. To become a productive Ceres dev, you're going to want to go through the following steps.
 
 ## Index
-1. Request Access To Development Resources
+1. [Request Access To Development Resources](https://github.com/racker/ceres/wiki#request-access-to-development-resources)
 
 ## Request Access To Development Resources
 
