@@ -5,6 +5,7 @@
 The main objective of this page is to onboard new devs onto the Ceres project. To become a productive Ceres dev, you're going to want to go through the following steps.
 
 ## Index
+1. Request Access To Development Resources
 
 ## Request Access To Development Resources
 
@@ -49,6 +50,14 @@ For example, if your sign into Google Cloud using your Rackspace SSO after you h
 ### Java Installation
 
 You need to install JDK 14 in your system which can be downloaded easily from [AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot)
+
+### IDE Setup
+
+We use IntelliJ Ultimate as our IDE since it provides strong support for Spring Boot, Go, Kubernetes, and several other related technologies. When you join, you should already have a request submitted for IntelliJ Ultimate, but check with your manager if you don't get a license emailed to you within a few days. In the meantime, IntelliJ Ultimate can be "pre-installed" since it provides a trial license period.
+Setup the Java coding style to be used by the IntelliJ editor when reformatting. First [download](https://raw.githubusercontent.com/google/styleguide/gh-pages/intellij-java-google-style.xml) Google's Java coding style configuration for IntelliJ. In IntelliJ's preferences, navigate to the section "Editor > Code Style > Java" and import the downloaded XML file as shown here:
+
+
+
 
 
 
