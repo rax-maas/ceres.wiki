@@ -6,6 +6,7 @@ The main objective of this page is to onboard new devs onto the Ceres project. T
 
 ## Index
 1. [Request Access To Development Resources](https://github.com/racker/ceres/wiki#request-access-to-development-resources)
+2. [Request Access to Metrics Environments](https://github.com/racker/ceres/wiki#request-access-to-metrics-environments)
 
 ## Request Access To Development Resources
 
