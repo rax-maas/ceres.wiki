@@ -104,6 +104,7 @@ For more detailed insights of the ceres application please refer to below links
 1. [Ceres Design document](https://github.com/racker/ceres/blob/master/DESIGN.md)
 1. [Ceres Docs Repo](https://github.com/Rackspace-Segment-Support/ceres-docs-internal) 
 1. [UMB Ceres Ingester Repo](https://github.com/Rackspace-Segment-Support/umb-ceres-ingestor)
+1. [Ceres Docs Internal](https://github.com/Rackspace-Segment-Support/ceres-docs-internal)
 
 ## Useful Resources
 
