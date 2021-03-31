@@ -74,8 +74,9 @@ Check out and import the latest [Ceres](https://github.com/racker/ceres) branch 
 
 * _Main class: com.rackspace.ceres.app.CeresApplication_
 * _profiles: downsample,ingest,query,dev_
+* _Runtime JRE: 14+_
 
-For a complete walkthrough follow [READE.md](https://github.com/racker/ceres/blob/master/README.md)
+For more details refer [READE.md](https://github.com/racker/ceres/blob/master/README.md). It should walk you through the necessary steps
 
 ### State of the Project
 
