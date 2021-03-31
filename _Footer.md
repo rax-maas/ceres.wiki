@@ -56,7 +56,7 @@ For example, if your sign into Google Cloud using your Rackspace SSO after you h
 ### System Requirements
 
 1. [Docker](https://docs.docker.com/get-docker/) - 19.03.0+
-2. Maven - 
+2. Maven
 3. testcontainers/ryuk - 0.3.0 (Required to run unit test)
 
 ### Java Installation
@@ -76,7 +76,7 @@ Check out and import the latest [Ceres](https://github.com/racker/ceres) branch 
 * _profiles: downsample,ingest,query,dev_
 * _Runtime JRE: 14+_
 
-For more details refer [READE.md](https://github.com/racker/ceres/blob/master/README.md). It should walk you through the necessary steps
+For more details refer [README](https://github.com/racker/ceres/blob/master/README.md). It should walk you through the necessary steps
 
 ### State of the Project
 
