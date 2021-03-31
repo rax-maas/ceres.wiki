@@ -53,6 +53,12 @@ Note that if you are already logged into your Google account each additional acc
 
 For example, if your sign into Google Cloud using your Rackspace SSO after you have already signed into Google using your account, you can instead access the GKE project directly using [https://console.cloud.google.com?authuser=1](https://console.cloud.google.com?authuser=1) as the link. In this case, **authuser=1** relates to your Rackspace sign-on and **authuser=0** or excluding that parameter will relate to your account. Due to this, it can be a good idea to use [https://console.cloud.google.com?authuser=1](https://console.cloud.google.com?authuser=1) as your bookmark.
 
+### System Requirements
+
+1. [Docker](https://docs.docker.com/get-docker/) - 19.03.0+
+2. Maven - 
+3. testcontainers/ryuk - 0.3.0 (Required to run unit test)
+
 ### Java Installation
 
 You need to install JDK 14 in your system which can be downloaded easily from [AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot)
@@ -63,11 +69,6 @@ We use IntelliJ Ultimate as our IDE since it provides strong support for Spring 
 Setup the Java coding style to be used by the IntelliJ editor when reformatting. First [download](https://raw.githubusercontent.com/google/styleguide/gh-pages/intellij-java-google-style.xml) Google's Java coding style configuration for IntelliJ. In IntelliJ's preferences, navigate to the section "Editor > Code Style > Java" and import the downloaded XML file.
 
 ## Setup Your Dev Environment
-
-### System Requirements
-1. Docker - 19.03.0+
-2. Maven - 
-3. testcontainers/ryuk - 0.3.0 (Required incase of running the units)
 
 Start with the README in the [Ceres](https://github.com/racker/ceres/blob/master/README.md) project. It should walk you through the necessary steps.
 
@@ -107,7 +108,6 @@ This section is to discuss what needs to happen in Ceres.
 
 For more detailed insights of the ceres application please refer to below links
 1. [Ceres Design document](https://github.com/racker/ceres/blob/master/DESIGN.md)
-1. [Ceres Docs Repo](https://github.com/Rackspace-Segment-Support/ceres-docs-internal) 
 1. [UMB Ceres Ingester Repo](https://github.com/Rackspace-Segment-Support/umb-ceres-ingestor)
 1. [Ceres Docs Internal](https://github.com/Rackspace-Segment-Support/ceres-docs-internal)
 1. [Accessing Load Test Cluster](https://github.com/Rackspace-Segment-Support/ceres-docs-internal/tree/master/guides/accessing-loadtest-gke-cluster)
