@@ -70,7 +70,12 @@ Setup the Java coding style to be used by the IntelliJ editor when reformatting.
 
 ## Setup Your Dev Environment
 
-Start with the README in the [Ceres](https://github.com/racker/ceres/blob/master/README.md) project. It should walk you through the necessary steps.
+Check out and import the latest [Ceres](https://github.com/racker/ceres) branch into the Intellij IDE and add a new run-time configuration with the following details.
+
+* _Main class: com.rackspace.ceres.app.CeresApplication_
+* _profiles: downsample,ingest,query,dev_
+
+For a complete walkthrough follow [READE.md](https://github.com/racker/ceres/blob/master/README.md)
 
 ### State of the Project
 
