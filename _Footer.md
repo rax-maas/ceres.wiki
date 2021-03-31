@@ -57,7 +57,7 @@ For example, if your sign into Google Cloud using your Rackspace SSO after you h
 
 1. [Docker](https://docs.docker.com/get-docker/) - 19.03.0+
 2. Maven
-3. testcontainers/ryuk - 0.3.0 (Required to run unit test)
+3. [testcontainers/ryuk](https://hub.docker.com/r/testcontainers/ryuk) - 0.3.0 (Required to run unit test)
 4. [OpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot) - 14+
 
 ### IDE Setup
