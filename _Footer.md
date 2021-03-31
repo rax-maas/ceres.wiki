@@ -57,8 +57,7 @@ For example, if your sign into Google Cloud using your Rackspace SSO after you h
 
 1. [Docker](https://docs.docker.com/get-docker/) - 19.03.0+
 2. [Maven](https://maven.apache.org/download.cgi) - 3.6.x
-3. [testcontainers/ryuk](https://hub.docker.com/r/testcontainers/ryuk) - 0.3.0 (Required to run unit test)
-4. [OpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot) - 14+
+3. [OpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot) - 14+
 
 ### IDE Setup
 
@@ -74,6 +73,10 @@ Check out and import the latest [Ceres](https://github.com/racker/ceres) branch 
 * _Runtime JRE: 14+_
 
 For more details refer [README](https://github.com/racker/ceres/blob/master/README.md). It should walk you through the necessary steps
+
+Note: While running the unit tests if you face any exception related to testcontainer one needs to pull the docker image "testcontainers/ryuk:0.3.0" and re-run the test.
+
+`$ docker pull testcontainers/ryuk:0.3.0`
 
 ### State of the Project
 
