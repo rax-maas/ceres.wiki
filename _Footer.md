@@ -64,6 +64,11 @@ Setup the Java coding style to be used by the IntelliJ editor when reformatting.
 
 ## Setup Your Dev Environment
 
+### System Requirements
+1. Docker - 19.03.0+
+2. Maven - 
+3. testcontainers/ryuk - 0.3.0 (Required incase of running the units)
+
 Start with the README in the [Ceres](https://github.com/racker/ceres/blob/master/README.md) project. It should walk you through the necessary steps.
 
 ### State of the Project
