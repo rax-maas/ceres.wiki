@@ -36,7 +36,7 @@ For example, if your sign into Google Cloud using your Rackspace SSO after you h
 3. [OpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk14&jvmVariant=hotspot) - 14+
 
 
-## Setup Your Dev Environment
+### Setup Your Dev Environment
 
 Check out and import the latest [Ceres](https://github.com/racker/ceres) branch into the Intellij IDE and add a new run-time configuration with the following details.
 
@@ -59,14 +59,14 @@ Ceres is a multi-tenant product that gives a platform for storing and serving ti
 Ceres uses GCP Cloud Builds for CI/CD pipeline to build the application and deploy it on the GCP platform.
 
 
-## The Future
+### The Future
 
 This section is to discuss what needs to happen in Ceres.
 
 1. OpenTSDB API support for Grafana from the ceres application.
 1. Dynamics down sampling partition assignments for balancing out data storage.
 
-## References Links
+### References Links
 
 For more detailed insights of the ceres application please refer to below links
 1. [Ceres Design document](https://github.com/racker/ceres/blob/master/DESIGN.md)
@@ -74,7 +74,7 @@ For more detailed insights of the ceres application please refer to below links
 1. [Ceres Docs Internal](https://github.com/Rackspace-Segment-Support/ceres-docs-internal)
 1. [Accessing Load Test Cluster](https://github.com/Rackspace-Segment-Support/ceres-docs-internal/tree/master/guides/accessing-loadtest-gke-cluster)
 
-## Useful Resources
+### Useful Resources
 
 1. [Spring Boot Webflux](https://docs.spring.io/spring-framework/docs/current/reference/html/web-reactive.html) 
 1. [Spring Reactive + Cassandra](https://docs.spring.io/spring-data/cassandra/docs/current/reference/html/#reference)
