@@ -6,10 +6,10 @@ The main objective of this page is to onboard new devs onto the Ceres project. T
 
 ## Index
 1. [Request Access to Metrics Environments](https://github.com/racker/ceres/wiki#request-access-to-metrics-environments)
-2. [Setup Your Dev Environment](https://github.com/racker/ceres/wiki/_Footer/_edit#setup-your-dev-environment)
-3. [The Future](https://github.com/racker/ceres/wiki/_Footer/_edit#the-future)
-4. [References Links](https://github.com/racker/ceres/wiki/_Footer/_edit#references-links)
-5. [Useful Resources](https://github.com/racker/ceres/wiki/_Footer/_edit#useful-resources)
+2. [Setup Your Dev Environment](https://github.com/racker/ceres/wiki#setup-your-dev-environment)
+3. [The Future](https://github.com/racker/ceres/wiki#the-future)
+4. [References Links](https://github.com/racker/ceres/wiki#references-links)
+5. [Useful Resources](https://github.com/racker/ceres/wiki#useful-resources)
 
 
 ## JIRA
