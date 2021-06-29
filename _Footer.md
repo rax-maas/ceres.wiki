@@ -73,6 +73,7 @@ For more detailed insights of the ceres application please refer to below links
 1. [UMB Ceres Ingester Repo](https://github.com/Rackspace-Segment-Support/umb-ceres-ingestor)
 1. [Ceres Docs Internal](https://github.com/Rackspace-Segment-Support/ceres-docs-internal)
 1. [Accessing Load Test Cluster](https://github.com/Rackspace-Segment-Support/ceres-docs-internal/tree/master/guides/accessing-loadtest-gke-cluster)
+1. [Ceres GKE Services](https://github.com/Rackspace-Segment-Support/ceres-docs-internal/blob/master/overview/ceres-gke-services.png)
 
 ### Useful Resources
 
