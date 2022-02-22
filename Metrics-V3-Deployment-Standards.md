@@ -24,7 +24,7 @@
 * Now the tagged build can be manually move to staging environment and we can run some tests like automation test suites, performance/load tests and system tests in staging.
 * After this automatically deploy the build to production.
 
-### NOTES:
+#### NOTES:
 * Jira has support for creating branches with suggested naming.
 * We can divide into multiple PR. First PR can be just a skeleton and then build up on that.
 * Static code analysis? Do we need to have tool like SonarQube?
