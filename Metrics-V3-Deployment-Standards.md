@@ -1,3 +1,4 @@
+# PR Best Practices
 * Branch Naming: 
     * Follow the following pattern to name the branch <author>/<branch-type>/<branch-name> for ex: rohit/feature/CERES-654-Create-controller-class. 
     * Branch type can be like feature, bugfix.
