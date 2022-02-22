@@ -19,14 +19,7 @@ Our project is on this [link](https://jira.rax.io/secure/RapidBoard.jspa?rapidVi
 
 ### Request Access to Metrics Environments
 
-* Request one of the GCP Admins (Brandon, Nick, Shawn, or Terry) to create a GCP user for you on admin.google.com in the monplat.rackspace.net OU and email your login credentials to you.
-* Request one of them adds your new login to the appropriate developer group (Ceres Developers in this case.
-
-Access these via [https://console.cloud.google.com](https://console.cloud.google.com)
-
-Note that if you are already logged into your Google account each additional account you log in with will receive a new id. 
-
-For example, if your sign into Google Cloud using your Rackspace SSO after you have already signed into Google using your account, you can instead access the GKE project directly using [https://console.cloud.google.com?authuser=1](https://console.cloud.google.com?authuser=1) as the link. In this case, **authuser=1** relates to your Rackspace sign-on and **authuser=0** or excluding that parameter will relate to your account. Due to this, it can be a good idea to use [https://console.cloud.google.com?authuser=1](https://console.cloud.google.com?authuser=1) as your bookmark.
+https://github.com/Rackspace-Segment-Support/ceres-docs-internal/blob/master/overview/Rackspace%20GCP%20Projects%20Standard.md#the-process-how-to-get-access-to-gcp-team-projects-for-new-team-member
 
 
 ### System Requirements
